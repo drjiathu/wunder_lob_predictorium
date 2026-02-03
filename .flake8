@@ -1,0 +1,20 @@
+[flake8]
+# 设置最大行长度为100，比默认的80更适合现代显示器和开发环境
+max-line-length = 100
+
+# 忽略某些常见的警告
+ignore = E203, W503
+
+# 排除不需要检查的目录
+exclude =
+    .git,
+    __pycache__,
+    build,
+    dist,
+    .venv,
+    venv,
+    .eggs,
+    *.egg-info
+
+# 包含的文件模式
+include = *.py
